@@ -1,1 +1,2 @@
-Welcome to the School-Project wiki!
+# SOFTWARE
+### Functioning of Processing
