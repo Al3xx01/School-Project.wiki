@@ -7,3 +7,8 @@ _Processing is a flexible software sketchbook and a language for learning how to
 Our programmers use Processing to write the code of our videogame in an efficient but easy way.
 
 Furthermore, Processing is good for the implementation of Emotiv Epoc+ headset, the tool that we'd use to improve our project.
+
+### Mind your OSC
+![](https://upload.wikimedia.org/wikipedia/en/thumb/8/80/Emotiv_logo.svg/1280px-Emotiv_logo.svg.png)
+
+__
