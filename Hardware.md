@@ -7,6 +7,7 @@ _Emotiv Epoc+ headset is designed for research of the human brain and it provide
          4-> WIRELESSLY CONNECTS: PC and mobile devices
           5-> RECHARGEABLE: up to 12 hours of battery
            6-> 9 AXIS MOTION SENSORS: detect head movements
+![](https://emotiv-website-uploads-live.s3.amazonaws.com/uploads/2016/06/Epoc-product-image.png)
 ### Performance & Wellness
 _Unlock the power of your mind with affordable brain sensing technology_ /
 _Knowledge is power_ /
