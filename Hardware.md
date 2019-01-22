@@ -1,5 +1,5 @@
-### Il premiato EMOTIV EPOC +
-_è progettato per la ricerca del cervello umano scalabile e contestuale e fornisce l'accesso ai dati del cervello di livello professionale con un design rapido e facile da usare._
+### EMOTIV EPOC +
+_Emotiv Epoc+ headset is designed for research of the human brain and it provides the access at brain datas with a professional level with a quick and easy to use design._
 ### Key features: 
       1-> 14 CHANNEL EEG: whole brain sensing
        2-> FAST SET UP: only 3-5 minutes
