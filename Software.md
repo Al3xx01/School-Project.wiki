@@ -11,4 +11,4 @@ Furthermore, Processing is good for the implementation of Emotiv Epoc+ headset, 
 ### Mind your OSC
 ![](https://upload.wikimedia.org/wikipedia/en/thumb/8/80/Emotiv_logo.svg/1280px-Emotiv_logo.svg.png)
 
-__
+Mind your OSC is an application developed by Emotiv with the purpose of controlling the helmet Epoc+. This software allows to the user
