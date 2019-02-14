@@ -8,7 +8,7 @@ Our programmers use Processing to write the code of our videogame in an efficien
 
 Furthermore, Processing is good for the implementation of Emotiv Epoc+ headset, the tool that we'd use to improve our project.
 
-### Mind your OSC
+### Emotiv Xavier Emokey
 ![](https://upload.wikimedia.org/wikipedia/en/thumb/8/80/Emotiv_logo.svg/1280px-Emotiv_logo.svg.png)
 
-Mind your OSC is an application developed by Emotiv with the purpose of controlling the helmet Epoc+. This software allows to the user
+Emokey is an application developed by Emotiv aimed to controlling the helmet Epoc+. This software detects the values obtained by the helmet and compares them with preset values: if the detected values are higher than the limits, the program switch a button on. This can become an output from Emokey and at the same time it can be used as an input for the videogame: in our game, if the player loses his focus, the ball of Arkanoid becomes more and more see-through so that the match is more difficult to win and the user has to concentrate on it.
