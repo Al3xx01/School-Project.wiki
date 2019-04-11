@@ -1,1 +1,1 @@
-Welcome to the School-Project wiki!
+Welcome to the MindArkanoid wiki!
