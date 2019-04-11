@@ -1,0 +1,5 @@
+Welcome to the MindArkanoid wiki!
+
+You can read all key information about our project in these pages.
+In the page "Hardware" you'll find technical specifications about the physical part we used for our project.
+In the page "Software" there are key information about the code of MindArkanoid and the programs we used to develop it.
